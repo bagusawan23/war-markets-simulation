@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-23",
  "items": {
   "hormuz": [
    {
@@ -26,18 +26,25 @@
   ],
   "yanbu": [
    {
-    "date": "2026-09-14",
-    "title": "Pipa Timur–Barat (4–5 juta barel/hari) ditutup sementara; penutupan menyangkut hingga 5% pasokan minyak dunia.",
-    "title_en": "The East-West pipeline (4–5 million bpd) was shut temporarily, affecting up to 5% of world oil supply.",
-    "source": "Al Jazeera",
-    "url": "https://aljazeera.com/news/2026/9/14/why-saudi-arabias-east-west-pipeline-matters-for-global-oil"
+    "date": "2026-11-22",
+    "title": "Saudi Arabia turns to Ukraine , South Korea and others to counter attacks",
+    "title_en": "Saudi Arabia turns to Ukraine , South Korea and others to counter attacks",
+    "source": "stripes.com",
+    "url": "https://www.stripes.com/theaters/middle_east/2026-11-22/saudi-arabia-weapons-23544624.html"
    },
    {
-    "date": "2026-09-12",
-    "title": "Arab Saudi menutup pipa setelah serangan drone; Baghdad menyatakan serangan berasal dari wilayah Irak.",
-    "title_en": "Saudi Arabia shut the pipeline after a drone attack; Baghdad confirmed the strike came from Iraqi territory.",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/amp/news/2026/9/12/saudi-arabia-shuts-critical-oil-pipeline-after-drone-attack-what-happened"
+    "date": "2026-11-22",
+    "title": "Iran strike injures two in Bahrain , Riyadh denounces criminal attacks",
+    "title_en": "Iran strike injures two in Bahrain , Riyadh denounces criminal attacks",
+    "source": "nzherald.co.nz",
+    "url": "https://www.nzherald.co.nz/world/iran-strike-injures-two-in-bahrain-riyadh-denounces-criminal-attacks/JOU6RQWWQVC2NJPM3LLQBIRJE4/"
+   },
+   {
+    "date": "2026-11-21",
+    "title": "Arab News | The logic behind Saudi Arabia strategy",
+    "title_en": "Arab News | The logic behind Saudi Arabia strategy",
+    "source": "arabnews.com",
+    "url": "https://www.arabnews.com/opinion/the-logic-behind-saudi-arabias-strategy-3013332"
    }
   ],
   "bab": [
@@ -76,11 +83,25 @@
   ],
   "donbas": [
    {
-    "date": "2026-09-13",
-    "title": "Rusia menyerang fasilitas energi di wilayah Odesa; Ukraina mengklaim menghantam kilang di Rusia selatan dan Tatarstan.",
-    "title_en": "Russia hit energy sites in the Odesa region; Ukraine claimed strikes on refineries in southern Russia and Tatarstan.",
-    "source": "Stars and Stripes",
-    "url": "https://www.stripes.com/theaters/europe/2026-09-13/ukraine-russia-war-refineries-ports-22843801.html"
+    "date": "2026-11-23",
+    "title": "How Kim Jong Un gets away with building nukes and ghosting Trump",
+    "title_en": "How Kim Jong Un gets away with building nukes and ghosting Trump",
+    "source": "livemint.com",
+    "url": "https://www.livemint.com/global/how-kim-jong-un-gets-away-with-building-nukes-and-ghosting-trump-11795397191350.html"
+   },
+   {
+    "date": "2026-11-23",
+    "title": "BT BIG STORY : India growth story faces a twin squeeze from inflation and the rupee",
+    "title_en": "BT BIG STORY : India growth story faces a twin squeeze from inflation and the rupee",
+    "source": "businesstoday.in",
+    "url": "https://www.businesstoday.in/latest/economy/story/bt-big-story-indias-growth-story-faces-a-twin-squeeze-from-inflation-and-the-rupee-568837-2026-11-20"
+   },
+   {
+    "date": "2026-11-23",
+    "title": "Trump cites peace declaration in Shenzen on heels of Quad summit ; Whoever wins SI win – World Tribune : U . S . Politics and Culture , Geostrategy , China , North Korea , Corporate Watch , Media Watch",
+    "title_en": "Trump cites peace declaration in Shenzen on heels of Quad summit ; Whoever wins SI win – World Tribune : U . S . Politics and Culture , Geostrategy , China , North Korea , Corporate Watch , Media Watch",
+    "source": "worldtribune.com",
+    "url": "https://worldtribune.com/trump-cites-peace-declaration-at-3-way-summit-on-heels-of-quad-summit-whoever-wins-si-wins/"
    }
   ],
   "kalin": [
